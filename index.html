@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turn Clicks into Cash</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background:#f4f6f9;
+      color:#333;
+      overflow-x:hidden;
+    }
+    header {
+      background:linear-gradient(90deg,#1a1a40,#2a0d68,#52006a);
+      color:#fff;
+      padding:1rem 3rem;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0 2px 10px rgba(0,0,0,0.2);
+    }
+    header .logo {
+      font-size:1.3rem;
+      font-weight:700;
+      letter-spacing:1px;
+    }
+    header nav a {
+      color:#fff;
+      margin:0 1rem;
+      text-decoration:none;
+      font-weight:500;
+      transition:0.3s;
+    }
+    header nav a:hover {color:#ffeb3b;}
+    .cta-btn {
+      background:#ff4d4d;
+      color:#fff;
+      padding:0.7rem 1.5rem;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+      box-shadow:0 4px 12px rgba(255,77,77,0.4);
+    }
+    .cta-btn:hover {background:#e60000;transform:scale(1.05);}
+    .hero {
+      text-align:center;
+      padding:6rem 2rem;
+      background:linear-gradient(to right,#1a1a40,#2a0d68,#52006a);
+      color:#fff;
+    }
+    .hero h1 {
+      font-size:2.8rem;
+      margin-bottom:1rem;
+      animation:fadeInDown 1s ease;
+    }
+    .hero p {
+      font-size:1.2rem;
+      margin-bottom:2rem;
+      opacity:0.9;
+      animation:fadeIn 1.5s ease;
+    }
+    section {
+      padding:4rem 2rem;
+      max-width:1200px;
+      margin:auto;
+    }
+    section h2 {
+      text-align:center;
+      margin-bottom:2rem;
+      font-size:2rem;
+      font-weight:700;
+      color:#2a0d68;
+    }
+    .steps,.benefits {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:2rem;
+    }
+    .card {
+      background:#fff;
+      padding:2rem;
+      border-radius:15px;
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+      text-align:center;
+      transition:0.3s;
+    }
+    .card:hover {transform:translateY(-8px);box-shadow:0 10px 30px rgba(0,0,0,0.15);}
+    footer {
+      background:#0a0a23;
+      color:#fff;
+      text-align:center;
+      padding:2rem;
+      margin-top:2rem;
+      font-size:0.9rem;
+    }
+    footer a {color:#ff4d4d;text-decoration:none;}
+    
+    /* Sticky Banner */
+    .sticky-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background:linear-gradient(90deg,#ff4d4d,#e60073);
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      z-index: 1000;
+      font-weight:600;
+      font-size:1rem;
+      box-shadow:0 -3px 12px rgba(0,0,0,0.2);
+    }
+    .sticky-banner a {
+      background:#fff;
+      color:#e60000;
+      padding:0.6rem 1.2rem;
+      border-radius:25px;
+      font-weight:bold;
+      text-decoration:none;
+      margin-left:1rem;
+      transition:0.3s;
+    }
+    .sticky-banner a:hover {background:#ffeaea;}
+
+    /* Popup */
+    .popup {
+      display:none;
+      position:fixed;
+      top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.6);
+      z-index:2000;
+      justify-content:center;
+      align-items:center;
+    }
+    .popup-content {
+      background:#fff;
+      padding:2.5rem;
+      border-radius:20px;
+      text-align:center;
+      max-width:420px;
+      box-shadow:0 8px 30px rgba(0,0,0,0.3);
+      animation:fadeIn 0.5s ease;
+      position:relative;
+    }
+    .popup-content h2 {margin-bottom:1rem;color:#2a0d68;}
+    .popup-content p {font-size:1.1rem;margin-bottom:1.5rem;}
+    .popup-close {
+      position:absolute;
+      top:15px;
+      right:20px;
+      font-size:22px;
+      cursor:pointer;
+      color:#666;
+    }
+
+    @keyframes fadeIn {
+      from {opacity:0;transform:scale(0.8);}
+      to {opacity:1;transform:scale(1);}
+    }
+    @keyframes fadeInDown {
+      from {opacity:0;transform:translateY(-30px);}
+      to {opacity:1;transform:translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"> <strong>CLICK2EARN</strong></div>
+    <nav>
+    </nav>
+    <a href="https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6" class="cta-btn" target="_blank">Start Now</a>
+  </header>
+
+  <section class="hero">
+    <h1>Turn Clicks into Cash – Easy, Fast, Global.</h1>
+    <p>The link monetization solution with unlimited potential. Simple clicks, big opportunities for you.</p>
+    <a href="https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6" class="cta-btn" target="_blank">Try it Free Now</a>
+  </section>
+
+  <section id="how">
+    <h2>How Does It Work?</h2>
+    <div class="steps">
+      <div class="card">
+        <h3>1. Register</h3>
+        <p>Create an account and get your unique link.</p>
+        <a href="https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6" target="_blank" class="cta-btn">Register Now</a>
+      </div>
+      <div class="card">
+        <h3>2. Share</h3>
+        <p>Spread your link on social media, blogs, or any platform.</p>
+      </div>
+      <div class="card">
+        <h3>3. Earn</h3>
+        <p>Get paid every time your link is clicked.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="promo">
+    <h2>Special Promo & Offer</h2>
+    <div class="card">
+      <p> Get bonus clicks for a limited time! Don't miss out on this opportunity.</p>
+      <a href="https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6" class="cta-btn" target="_blank">Join Promo</a>
+    </div>
+  </section>
+
+  <section id="join" style="text-align:center;">
+    <h2>Ready to Turn Clicks into Cash?</h2>
+    <a href="https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6" class="cta-btn" target="_blank">Join Now</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CLICK2EARN. All Rights Reserved.</p>
+    <p><a href="#">Disclaimer</a> | <a href="#">Privacy Policy</a></p>
+  </footer>
+
+  <div class="sticky-banner">
+     Don't miss this opportunity! 
+    <a href="https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6" target="_blank">Click Here</a>
+    
+  </div>
+
+  <div class="popup" id="promoPopup">
+    <div class="popup-content">
+      <span class="popup-close" onclick="document.getElementById('promoPopup').style.display='none'">&times;</span>
+      <h2> Special Promo!</h2>
+      <p>Get more earnings with this limited-time offer.</p>
+      <a href="https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6" class="cta-btn" target="_blank">Join Now</a>
+    </div>
+  </div>
+
+  <script type='text/javascript' src='//domicilesweetheart.com/a9/78/55/a978553364827b7e7c6995bb322f2fe9.js'></script>
+  <script type='text/javascript' src='//domicilesweetheart.com/ee/e8/39/eee83942149bd937a62ed5eded3b3885.js'></script>
+
+  <script>
+    // Display popup automatically after 5 seconds
+    setTimeout(function(){
+      document.getElementById('promoPopup').style.display = 'flex';
+    }, 5000);
+
+    // Automatic redirect after 15 seconds
+    setTimeout(function(){
+      window.location.href = "https://domicilesweetheart.com/tc4q8ra9?key=ec5d6b21115d662b415daa7a7ef8eed6";
+    }, 15000);
+  </script>
+  
+  <script type="text/javascript" src="<script type='text/javascript' src='//domicilesweetheart.com/ee/e8/39/eee83942149bd937a62ed5eded3b3885.js'></script>">
+<script type="text/javascript" src="<script type='text/javascript' src='//domicilesweetheart.com/a9/78/55/a978553364827b7e7c6995bb322f2fe9.js'></script>">
+
+
+</body>
+</html>
